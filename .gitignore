@@ -1,0 +1,13 @@
+/vendor
+/node_modules
+composer.lock
+.env
+.env.*
+!.env.example
+.phpunit.result.cache
+.phpunit.cache
+/database/*.sqlite
+build
+.idea
+.vscode
+.DS_Store

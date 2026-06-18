@@ -1,0 +1,45 @@
+{
+    "name": "yourvendor/laravel-task-sync",
+    "description": "OAuth and API client for syncing work into external project tools, with a pluggable provider.",
+    "keywords": ["laravel", "oauth", "tasks", "project-management", "clickup"],
+    "license": "MIT",
+    "require": {
+        "php": "^8.2|^8.3",
+        "illuminate/support": "^11.0|^12.0",
+        "illuminate/http": "^11.0|^12.0",
+        "illuminate/database": "^11.0|^12.0",
+        "illuminate/bus": "^11.0|^12.0",
+        "illuminate/queue": "^11.0|^12.0",
+        "illuminate/contracts": "^11.0|^12.0"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.18",
+        "orchestra/testbench": "^9.0|^10.0",
+        "phpunit/phpunit": "^10.5|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Tasklink\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tasklink\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Tasklink\\TasklinkServiceProvider"
+            ],
+            "aliases": {
+                "Tasklink": "Tasklink\\Facades\\Tasklink"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
